@@ -30,23 +30,39 @@ The below totals:
   * **Cost:** $15.97 USD
   * **Link:** https://www.amazon.com/dp/B08GLDNSF5?ref=ppx_yo2ov_dt_b_fed_asin_title
 
+* **Qty 1** - uxcell 8pcs LM10LUU Linear Ball Bearings, 10mm Bore 19mm OD 55mm
+  * **Cost:** $28.21 USD
+  * **Link:** https://www.amazon.com/uxcell-LM10LUU-Bearings-Bearing-Printer/dp/B0CNCR3RDV/ref=sr_1_8?crid=2XQK3HMF4PZBC&dib=eyJ2IjoiMSJ9.rFu6yr0XIX60h2llVSONC9FXHaaabqd_a8qaxtfPeFWR4sZJvRxFbplI2MlKgO6Ko-2wbyq7CTeWufm6BqcM7lUvwZfqI-Owr_gabDCMyhYmWy2gbz_OeJRRR7p8hNkfu3dBUOPJisXAHNs7p3rkaFly8h5mjlZK5mZGtZ2povnA3IbN342z0XEmCLlF5GwThI8LY7llTqzlrOlj0typrj5JnPq3fazNETNCBpJFVHaUpBxNcbpXI7wLq_MqZAjfnNilceIdfDhm8OiUtezwX7AjulbVzLfjNYbcTzJfra8.0LZUP2R08EnlLaX7yuO59U1B8ae603ZB_DWjqWWufPY&dib_tag=se&keywords=LM10LUU%2BLinear%2BBall%2BBearing%2B10x19x55mm&qid=1745782247&s=industrial&sprefix=lm10luu%2Blinear%2Bball%2Bbearing%2B10x19x55mm%2Cindustrial%2C357&sr=1-8&th=1
+
 * **Qty 1** - 8pcs 2040 Aluminum Extrusion Joint Plate Connector Corner L Bracket
   * **Cost:** $20.99 USD
   * **Link:** https://www.amazon.com/dp/B0CQSZGDWR?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+* **Qty 1** - M4-0.7 x 14mm Flat Head Socket Cap Screws Countersunk Bolts
+  * **Cost:** $8.54 USD
+  * **Link:** https://www.amazon.com/dp/B08P5N7DNS?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
 ***
 
 ## **X,Y,Z Axis Components**
 
-
-**_Please Note: If ordering these exact rails, they will need to be cut to size. I originally bought these at this size based on best pricing._**
-
-**_Additionally: If you can find a good price or are willing to, you can but the exact dimensions needed. Qty 2 - 800mm & Qty 2 - 600mm_**
-
-* **Qty 4** - (2-Pack)VEVOR Linear Guide Set: SFC20 1000mm W/ SC20 Slide Blocks & Guide Supports
+* **Qty 1** - 2 PCS 12mm x 1000mm (0.472 x 39.37 inches) Vigorous Linear Motion Rods
   * **Length:** 1000mm
-  * **Cost:** $107.92 USD ($26.98 per pack of 2 x 4)
-  * **Link:** https://www.temu.com/goods_snapshot.html?goods_id=601099626399470&title=Details&_x_sessn_id=k403exv9f5&refer_page_name=goods&refer_page_id=10032_1730492371654_zjbyg2htgj&refer_page_sn=10032
+  * **Cost:** $30.99 USD
+  * **Link:** https://www.amazon.com/dp/B0D4VQJN4F?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1
+
+* **Qty 1** - Orgry 2PCS Linear Motion Rods 10mm x 500mm
+  * **Length:** 500mm
+  * **Cost:** $15.90 USD
+  * **Link:** https://www.walmart.com/ip/Orgry-2PCS-Linear-Motion-Rods-10mm-x-500mm-39-19-68-inch-Case-Hardened-Chrome-Plated-Rod-Shaft-Guide-3D-Printer-DIY-CNC-Metric-h8-Tolerance/1731951618
+
+* **Qty 2** - Orgry 2PCS Linear Motion Rods 10mm x 600mm
+  * **Length:** 600mm
+  * **Cost:** $16.90 USD
+  * **Link:** https://www.walmart.com/ip/Orgry-2PCS-Linear-Motion-Rods-10mm-x-500mm-39-19-68-inch-Case-Hardened-Chrome-Plated-Rod-Shaft-Guide-3D-Printer-DIY-CNC-Metric-h8-Tolerance/1688309973
+
+
+***
 
 
 * **Qty 1** - GT2 Timing Belt 6mm Width + 4pcs 20 Teeth 5mm Bore Timing Pulley Wheel + 4pcs Idler
