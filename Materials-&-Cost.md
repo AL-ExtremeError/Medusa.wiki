@@ -12,14 +12,6 @@ When clicking on the links below, to avoid navigating away from this page, be su
 * **I am not including additional materials were purchased due to any mistakes or purchased unnecessarily**
 * **Some materials were purchased in a package that contained more than needed**
 
-The below totals: 
-* $746.39 USD W/ Printer(s)
-* $488.39 USD W/O Printers(s); If you have one already
-
-### _**Please Note: You will need two Elegoo Neptune 4 Max Printers in totality to do this build.**_ 
-
-***
-
 ## **Hardware**
 
 * **Qty 1** - 10PCS Straight Line Inside Connector Joint Bracket 
