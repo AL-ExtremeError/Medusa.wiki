@@ -1,6 +1,6 @@
 Welcome to the Medusa Build Guide!
 
-This guide will provide information, walk-thru's and files for a CoreXY Conversion of two Elegoo Neptune 4 Max 3d Printers into one wide 3d printer in which I call, Medusa.
+This guide will provide information, walk-thru's and files for a CoreXY Conversion of an Elegoo Neptune 4 Max 3d Printer which I call, Medusa.
 
 **Please Note:** Under the Build Documentation section, the links are listed in the order in which this build was done.
 
