@@ -1,3 +1,5 @@
+<img width="800" height="400" alt="Under_Contstruction" src="https://github.com/user-attachments/assets/af5ce3f6-0441-4adc-bd16-d6cb73a276e9" />
+
 # Materials & Cost
 
 On this page you will find all of the materials along with associated cost at the time of purchase along with any links to the products from where they were purchased. None of the links are affiliated & I am not affiliated with anything. 
