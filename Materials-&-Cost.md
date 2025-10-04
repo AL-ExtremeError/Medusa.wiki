@@ -44,7 +44,6 @@ When clicking on the links below, to avoid navigating away from this page, be su
   * **Cost:** $15.97 USD
   * **Link:** https://www.amazon.com/dp/B0BR2GWJQH?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1
 
-
 * **Qty 1** - 5pcs 2GT Idler Pulley 5mm Bore 18mm Dia. Aluminum Timing Belt Toothless for 6mm Width Belt
   * **Cost:** $9.99 USD
   * **Link:** https://www.amazon.com/dp/B0CD24G71B?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
@@ -64,6 +63,11 @@ When clicking on the links below, to avoid navigating away from this page, be su
   * **Cost:** $137.98 USD ($68.99 per pack)
   * **Link:** https://www.amazon.com/Mssoomm-Linear-Motion-Hardened-Printer/dp/B096QQ3TF1/ref=sr_1_6?crid=VMC8X0QB0RUO&dib=eyJ2IjoiMSJ9.XsgwQEu9oEBUKtIwdSfkQXQIkQG9tf5Mm8QvgFrc4CgbtgL8cO5hNknFz64qrnj74dUg5XGXUUC1Zqpz74W9PmaVvOihTwMQtyd3EjHpWoTTyJwXA6qLCupAfkgnonxjA7OxerKqCavBdRLxDcXoBJx8S-zB7ATpbQk2U6WhyHdXUmZR_cBlJ5juNF97tpa6fn1uoTcGCqnrtzJlgUy0W7QXSqjKwGLXPArgTjHog301gcNtJQzsHmT9Zhz--LosgdmZSxSOFVWx4AHPzEJL36mhzEwx54fRAcNtjMHB31E.jOlFElgnwGheB0YWJEvKq8zasUs5CcLIBABS6bqYc90&dib_tag=se&keywords=20mm+800mm&qid=1759594301&s=industrial&sprefix=20mm+800mm%2Cindustrial%2C136&sr=1-6
 
+* **Qty 2** - 2Pcs 12mm x 600mm Linear Rail Rod Shaft Case Hardened Chrome
+  * **Length:** 600mm
+  * **Cost:** $45.98 USD ($22.99 per pack)
+  * **Link:** https://www.amazon.com/dp/B0CW979TSW?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1
+
 * **Qty 2** - Tr8x2 Lead Screw with T8 Brass Nut (Acme Thread, 2mm Pitch, 4 Starts, 8mm Lead)
   * **Length:** 800mm
   * **Cost:** $32.43 USD
@@ -81,6 +85,9 @@ When clicking on the links below, to avoid navigating away from this page, be su
   * **Cost:** $13.99 USD
   * **Link:** https://www.amazon.com/dp/B0CMTGKRDK?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2
 
+* **Qty 1** - Female to Female Brass Hex Nut Spacer Screws Brass Hex Standoff M4 x 20mm 
+  * **Cost:** $6.99 USD
+  * **Link:** https://www.amazon.com/dp/B09NDJJJT8?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1
 
 ## <u>**Electrical Components**</u> **Please see notes below each item for further information**
 
