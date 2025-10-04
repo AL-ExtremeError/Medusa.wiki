@@ -14,6 +14,22 @@ When clicking on the links below, to avoid navigating away from this page, be su
 * **I am not including additional mate5rials were purchased due to any mistakes or purchased unnecessarily**
 * **Some materials were purchased in a package that contained more than needed**
 
+## **Frame:**
+
+  * **Side Note: If I were to do this again, I would use 4040 Aluminum Extrusions to avoid using so many support bars**
+
+* **Qty 4** - 2020 Aluminum Extrusions
+  * **Length:** 1220mm
+  * **Cost:** $45.99 USD
+  * **Link:** https://www.amazon.com/gp/product/B0D89Y7PCV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
+
+
+* **Qty 16** - 2040 Aluminum Extrusions
+  * **Length:** 600mm
+  * **Cost:** $119.98 USD ($59.99 per pack of 8 x 2)
+  * **Link:** https://www.amazon.com/gp/product/B0CLH4XYBV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
+
+
 ## **Hardware**
 
 * **Qty 1** - Linear Ball Bearings, LM12LUU 12mm Bore, Set of 4
