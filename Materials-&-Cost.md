@@ -1,4 +1,4 @@
-<img width="800" height="400" alt="Under_Contstruction" src="https://github.com/user-attachments/assets/af5ce3f6-0441-4adc-bd16-d6cb73a276e9" />
+<img height="150" alt="Under_Contstruction" src="https://github.com/user-attachments/assets/af5ce3f6-0441-4adc-bd16-d6cb73a276e9" />
 
 # Materials & Cost
 
@@ -11,7 +11,7 @@ When clicking on the links below, to avoid navigating away from this page, be su
 **Please Note:** 
 
 * **I am only including the materials of what was used**
-* **I am not including additional materials were purchased due to any mistakes or purchased unnecessarily**
+* **I am not including additional mate5rials were purchased due to any mistakes or purchased unnecessarily**
 * **Some materials were purchased in a package that contained more than needed**
 
 ## **Hardware**
