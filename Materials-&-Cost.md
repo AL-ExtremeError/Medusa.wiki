@@ -37,6 +37,7 @@ When clicking on the links below, to avoid navigating away from this page, be su
 * **Qty 4 - Stepper Motors (Will need to source Qty-2 additional for Quad Z Leveling)
 * **Qty 2 - Belt Tension Pulleys
 * **All Wiring (Some wiring may not be needed but safe to save all wiring)
+* **Qty 1 - Top 2020 which has the LED Lights
 
 ## <u>**Hardware**</u>
 
