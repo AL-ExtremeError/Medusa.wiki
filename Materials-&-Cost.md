@@ -93,6 +93,14 @@ When clicking on the links below, to avoid navigating away from this page, be su
   * **Cost:** $7.99 USD
   * **Link:** https://www.amazon.com/dp/B0DJP888H2?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1
 
+* **Qty 1** - (5 Pack)uxcell 8mm x 100mm 304 Stainless Steel Solid Round Rod
+  * **Cost:** $8.29 USD
+  * **Link:** https://www.amazon.com/dp/B082ZP5CLB?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_5
+
+* **Qty 1** - 6pcs LM8LUU Precision Linear Bearings for 8mm Rod Low Friction Slide Bearings
+  * **Cost:** $14.05 USD
+  * **Link:** https://www.amazon.com/dp/B093DSDR8D?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_9
+
 ## <u>**Electrical Components**</u>**
 ### **Please see notes below each item for further information**
 
